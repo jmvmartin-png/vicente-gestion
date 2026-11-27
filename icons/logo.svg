@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#24456F"/><stop offset="1" stop-color="#172E4C"/></linearGradient></defs>
+<rect width="512" height="512" rx="96" fill="url(#g)"/>
+<g fill="#F3EFE6" font-family="Crimson Text, Georgia, serif" text-anchor="middle">
+<text x="256" y="178" font-size="46" letter-spacing="14" font-weight="600">GRUPO</text>
+<rect x="156" y="200" width="200" height="3" fill="#F3EFE6" opacity=".55"/>
+<text x="258" y="330" font-size="150" font-weight="700" letter-spacing="2">V.G.</text>
+<rect x="196" y="362" width="120" height="3" fill="#F3EFE6" opacity=".55"/>
+</g></svg>
